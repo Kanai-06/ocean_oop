@@ -65,7 +65,7 @@ public class Main {
     }
 
     public static int[] getDimensions(){
-        if(getBoolean("Do you want to use default dimensions 225x80 (true/false) : ")) return new int[] {225, 80};
+        if(getBoolean("Do you want to use default dimensions 80x30 (true/false) : ")) return new int[] {80, 30};
 
         int[] res = new int[2];
 

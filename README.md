@@ -20,8 +20,8 @@ A companion Python script (`plot.py`) runs alongside the Java simulation to visu
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repository-url>
-   cd <your-repository-folder>
+   git clone https://github.com/Kanai-06/ocean_oop.git
+   cd ocean_oop/
    ```
 
 2. **Compile the Java source files:**
